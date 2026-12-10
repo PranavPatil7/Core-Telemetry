@@ -1,6 +1,6 @@
 <div align="center">
 
-# MacInside
+# Core Telemetry – Native macOS System Telemetry Platform 
 
 **A native macOS system dashboard — window + menu bar, iStat Menus/Stats style.**
 
@@ -11,7 +11,6 @@ Real-time CPU, memory, storage, network, hardware sensors, GPU and battery — i
 [![Swift](https://img.shields.io/badge/Swift-5.9-orange.svg)](https://swift.org)
 [![SwiftUI](https://img.shields.io/badge/SwiftUI-Observation-purple.svg)](https://developer.apple.com/swiftui)
 [![Languages](https://img.shields.io/badge/localized-FR%20%7C%20EN-blueviolet.svg)](#)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](#license)
 
 </div>
 
@@ -96,6 +95,4 @@ project.yml                   # XcodeGen config
 appcast.xml                   # Sparkle update feed
 ```
 
-## License
 
-MIT — see [`LICENSE`](LICENSE).
